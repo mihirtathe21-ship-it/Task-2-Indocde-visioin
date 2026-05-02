@@ -1,0 +1,113 @@
+/* Background */
+body {
+  margin: 0;
+  font-family: 'Segoe UI', Roboto, sans-serif;
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  min-height: 100vh;
+}
+
+/* Container */
+.container {
+  width: 400px;
+  margin: 60px auto;
+  background: #fff;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.2);
+  text-align: center;
+}
+
+/* Heading */
+h2 {
+  margin-bottom: 20px;
+  color: #333;
+}
+
+/* Input section */
+.input-section {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+/* Input */
+input {
+  flex: 1;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  outline: none;
+  transition: 0.3s;
+}
+
+input:focus {
+  border-color: #667eea;
+  box-shadow: 0 0 5px rgba(102, 126, 234, 0.5);
+}
+
+/* Add button */
+.input-section button {
+  background: #667eea;
+  color: white;
+}
+
+/* List */
+ul {
+  list-style: none;
+  padding: 0;
+}
+
+/* List item */
+li {
+  background: #f7f7f7;
+  margin: 10px 0;
+  padding: 12px;
+  border-radius: 8px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* 🔥 Button group (fix spacing here) */
+.button-group {
+  display: flex;
+  gap: 10px;
+}
+
+/* Buttons */
+button {
+  border: none;
+  border-radius: 6px;
+  padding: 6px 12px;
+  cursor: pointer;
+  font-size: 12px;
+  transition: 0.3s;
+}
+
+/* Edit */
+.edit-btn {
+  background: #38a169;
+  color: white;
+}
+
+.edit-btn:hover {
+  background: #2f855a;
+}
+
+/* Delete */
+.delete-btn {
+  background: #e53e3e;
+  color: white;
+}
+
+.delete-btn:hover {
+  background: #c53030;
+}
+
+/* Empty state */
+ul:empty::after {
+  content: "No users added yet 👀";
+  display: block;
+  color: #999;
+  margin-top: 20px;
+}
